@@ -145,7 +145,7 @@
 * [Mining Massive Datasets (Stanford University)](https://lagunita.stanford.edu/courses/course-v1:ComputerScience+MMDS+Fall2016/about) - курс, основанный на книге Mining of Massive Datasets авторов Jure Leskovec, Anand Rajaraman, and Jeff Ullman (они же являются инструкторами этого курса)
 * [CS109: Data Science (Harvard University)](http://web.stanford.edu/class/cs109/)
 * [Foundations of Machine Learning](https://bloomberg.github.io/foml/) — a part of Bloomberg's _Machine Learning EDU_ initiative
-
+* [MIT Applied AI and Data Science Program](https://professional-education-gl.mit.edu/mit-online-data-science-program) – an online program by MIT Professional Education covering Data Science, Machine Learning, Deep Learning, Generative AI, and Agentic AI
 ----------------------------------------------------
 
 ## Social
